@@ -1,0 +1,12 @@
+{
+    "model_name": "Optimized Logistic Regression",
+    "classes": {
+        "0": "Negative",
+        "1": "Neutral",
+        "2": "Positive"
+    },
+    "total_reviews": 22633,
+    "training_samples": 18106,
+    "testing_samples": 4527,
+    "sklearn_version": "1.6.1"
+}
